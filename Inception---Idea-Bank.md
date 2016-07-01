@@ -28,7 +28,7 @@
 * User can create alerts for for searches/filters that send them an email when a new opportunity matches that alert
 * User can request to learn about more opportunities by requesting information from the vested world admins if they don’t find what they are looking for. They also might be able to just do this on their own 
 
-**Individual Opportunities **
+**Individual Opportunities**
 * User can view documents related to an opportunity
 * User can commit to a transaction by indicating the amount they want to invest in an opportunity (questions: is this binding and can they back out?)
 * Special, admin-vetted users can CRUD opportunities and add information about an opportunity
@@ -46,7 +46,7 @@
 * Users can up vote responses so they are more prominently displayed
 * System flags potential spam
 
-**Opportunity Management **
+**Opportunity Management**
 * Admins can set the minimum investment amount
 * Admin can create, edit, update, delete opportunities
 * Admin can select who is allotted into each investment opportunity
@@ -78,7 +78,7 @@
 * Develop OWASP Security Policies
 * Encrypt sensitive stored data in DB
 
-**Integrations & Infrastructure **
+**Integrations & Infrastructure**
 * System integrates with DocuSign
 * System integrates with Amazon S3
 * System integrates with Amazon SES
