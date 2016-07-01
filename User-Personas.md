@@ -61,7 +61,9 @@ Donates time by volunteering to NPOs. Appreciates social impact companies like W
 -	Social validation to see other executives are also buying-in
 -	Used as bragging rights to their investor peers
  
+
 ***
+
 
 ### Early Adopter
 
