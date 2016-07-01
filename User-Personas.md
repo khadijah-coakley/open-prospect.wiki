@@ -1,5 +1,5 @@
 ### Profitable Pioneer
-**Name:** Krose (Profitable Pioneer), **Age**:45-55
+**Name:** Krose (Profitable Pioneer), **Age**: 45-55
 
 **Description**	
 Savvy investor. Makes investments in stocks, Silicon Valley startups, Miami hotels, etc. Looking for something new. They want their money to make more money. They give and take advice from/to other investors. 
@@ -38,7 +38,7 @@ Savvy investor. Makes investments in stocks, Silicon Valley startups, Miami hote
 **Description**
 Donates time by volunteering to NPOs. Appreciates social impact companies like Warby Parker, Tom’s shoes etc. Donates to NPOs year-around. 
 
-**Wants**	-	
+**Wants**
 
 * View opportunities
 -	See what other companies are doing
@@ -51,7 +51,9 @@ Donates time by volunteering to NPOs. Appreciates social impact companies like W
 -	Who else is investing?
 -	Who manages the investments?
 -	Understand the risk and political/other info about the country
-Why	-	They want return on human value
+
+**Why**	
+-	They want return on human value
 -	They have traveled there before and are connected to that cause 
 -	They somehow have a personal connection
 -	They want a return but they are not there primarily for the return.
@@ -63,10 +65,13 @@ Why	-	They want return on human value
 
 ### Early Adopter
 
-Name	Asher (Early Adopter)
-Age	29
-Description	Accredited investor, making over $200k/yr. Urban city dweller, reached a point in their career they are proud of. Likely in finance or management consulting, a “climb the ladder” type. 
-Wants	-	Understand how VW is different, what sets them apart?
+**Name**: Asher (Early Adopter), **Age**: 29
+
+**Description**
+Accredited investor, making over $200k/yr. Urban city dweller, reached a point in their career they are proud of. Likely in finance or management consulting, a “climb the ladder” type. 
+
+**Wants**	
+-	Understand how VW is different, what sets them apart?
 -	Understand if they qualify to be part of this?
 -	Seeks capital and social ROI
 -	Wants to highlight the “exclusivity” of this - climb the ladder
@@ -74,7 +79,9 @@ Wants	-	Understand how VW is different, what sets them apart?
 -	Want information on the investment
 -	Have a cause to speak of/to
 -	They need to feel proud, post it on LinkedIn
-Why	-	Want to invest capital in alternative areas
+
+**Why**	
+-	Want to invest capital in alternative areas
 -	Want higher return, the stock market isn’t doing it for them 
 -	Want bragging rights and something to talk about with their friends 
 -	Feeling inspired by what they are doing
@@ -87,7 +94,8 @@ Why	-	Want to invest capital in alternative areas
 
 ### Senior Industry Executive
 
-Name	Aubergine (Senior Industry Executive), Age	45
+**Name**: Aubergine (Senior Industry Executive), **Age**: 45
+
 **Description**	
 Senior industry exec, likely in the United States. Investing is not their main job, has a full-time job and therefore has limited time. 
 
@@ -102,7 +110,9 @@ Senior industry exec, likely in the United States. Investing is not their main j
 -	Wants a curated list of opportunities
 -	Want to help in another country or in a specific area 
 -	Want something that’s time effective
-Why	-	Seeking a connection 
+
+**Why**	
+-	Seeking a connection 
 -	They have limited time and a full-time job
 -	Reached a level in their career that they want to give back and share their experience and wealth of information 
 -	Want the challenge of something new and motivating that can excite me 
@@ -115,21 +125,26 @@ Why	-	Seeking a connection
 
 ### Local Consultant
 
-Name	Blake Blank (Local Consultant)
-Age	35
-	They are a consultant to Vested World, a gun for hire. Looking more for opportunity than social engagement. They may have primary jobs and this is a side hustle. 
-Wants	-	Wants to find someone to work for 
+**Name**: Blake Blank (Local Consultant), **Age**:35
+**Description**	
+They are a consultant to Vested World, a gun for hire. Looking more for opportunity than social engagement. They may have primary jobs and this is a side hustle. 
+
+**Wants**
+-	Wants to find someone to work for 
 -	Understand the time involvement
 -	They need to understand the needs of the company and how their time might be used
 -	Wants to be rated on the site to build up their profile
 -	Need to understand compensation: carry, equity, cash compensation, technical 
-Why	-	Looking more for economic impact or side hustle, motivated more to earn an income 
+
+**Why**	
+-	Looking more for economic impact or side hustle, motivated more to earn an income 
 -	More of someone searching for a job and looking at a job board
 -	Want to improve their profile and be seen as a trusted consultant 
 -	Wants more business 
 -	Location focused: i’m located in Nairobi and I want a job in Nairobi 
 -	Wants to receive compensation 
-Additional Notes	We did not spent much time discussing the other side of this consultant engagement, i.e the company hiring consultants. Some more thought needs to be given to how this would work and the experience the company goes through. 
+
+**Additional Notes**	We did not spent much time discussing the other side of this consultant engagement, i.e the company hiring consultants. Some more thought needs to be given to how this would work and the experience the company goes through. 
 
 -	These consultants might need to be vetted and the site’s UI needs to represent that they are trusted by VW
 -	Companies need to understand how to use a consultant
