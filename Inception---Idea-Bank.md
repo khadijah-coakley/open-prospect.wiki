@@ -2,6 +2,38 @@
 
 ***
 
+**Introduction**
+During the inception, we generated lots of ideas. While not all are immediately feasible or appropriate for Vested World, it’s helpful to catalog all ideas for inspiration and aspiration. These ideas are written in “agile story” form to capture a description of a software feature from an end-user perspective. The user story is a simplified version of a requirement that describes the type of user, what they want to do.
+
+**CMS**
+Need a content management system to add various types of content, from investor education to research reports. 
+
+* Admin can modify homepage information
+* Admin can add new pages
+* Admin can upload information to the site
+* Admin can create country profiles and update reports associated with those countries 
+* Admin can create a general FAQ item
+* User can view general FAQs
+
+
+**How does this platform work? (Content)**
+
+This section of ideas are likely generated as CMS content but broken out here as it’s important information for potential users and investors.
+
+* Investors are going to be investing in a Delaware LLC
+* Depending on the investment they may route it through Mauritius for tax purposes
+* Minimum investment is ,000 USD,  allows investors to invest up to a specific amount on a deal-by-deal basis 
+* Creating a secondary aftermarket, how the IPO process should work
+* Exclusion list, aka the things we won't invest in
+* Effective Social Governance (ESG) principles 
+* Special terms: ratchet, or liquidation preferences
+* Other investment and legal disclosures
+
+
+***
+
+### User Flow // Functionality Areas
+
 **Registration & Authentication**
 * User can signup/login with email
 * User can signup/login with Linkedin
