@@ -2,7 +2,7 @@
 
 ***
 
-**Registration & Authentication **
+**Registration & Authentication**
 * User can signup/login with email
 * User can signup/login with Linkedin
 * User can signup/login with Angel List
