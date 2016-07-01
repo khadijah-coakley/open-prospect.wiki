@@ -29,8 +29,9 @@ Savvy investor. Makes investments in stocks, Silicon Valley startups, Miami hote
 * Likely came to VW through tight investor network
 
 
+***
 
-Effective Altruist
+### Effective Altruist
 
 Name	Lord Sterling, III (Effective Altruist)
 Age	50
@@ -54,8 +55,9 @@ Why	-	They want return on human value
 -	Social validation to see other executives are also buying-in
 -	Used as bragging rights to their investor peers
  
+***
 
-Early Adopter
+### Early Adopter
 
 Name	Asher (Early Adopter)
 Age	29
@@ -77,8 +79,9 @@ Why	-	Want to invest capital in alternative areas
 -	Needs to take pride in their investments
 
  
+***
 
-Senior Industry Executive
+### Senior Industry Executive
 
 
 Name	Aubergine (Senior Industry Executive)
@@ -103,8 +106,9 @@ Why	-	Seeking a connection
 -	Startups are exciting! 
 
  
+***
 
-Local Consultant
+### Local Consultant
 
 Name	Blake Blank (Local Consultant)
 Age	35
