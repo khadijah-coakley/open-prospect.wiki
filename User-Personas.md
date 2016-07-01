@@ -33,10 +33,14 @@ Savvy investor. Makes investments in stocks, Silicon Valley startups, Miami hote
 
 ### Effective Altruist
 
-Name	Lord Sterling, III (Effective Altruist)
-Age	50
-Description	Donates time by volunteering to NPOs. Appreciates social impact companies like Warby Parker, Tom’s shoes etc. Donates to NPOs year-around. 
-Wants	-	View opportunities
+**Name**: Lord Sterling, III (Effective Altruist), **Age**: 50
+
+**Description**
+Donates time by volunteering to NPOs. Appreciates social impact companies like Warby Parker, Tom’s shoes etc. Donates to NPOs year-around. 
+
+**Wants**	-	
+
+* View opportunities
 -	See what other companies are doing
 -	Measure ROI for their impact/investment
 -	Want to know the terms of investment
@@ -83,11 +87,12 @@ Why	-	Want to invest capital in alternative areas
 
 ### Senior Industry Executive
 
+Name	Aubergine (Senior Industry Executive), Age	45
+**Description**	
+Senior industry exec, likely in the United States. Investing is not their main job, has a full-time job and therefore has limited time. 
 
-Name	Aubergine (Senior Industry Executive)
-Age	45
-Description	Senior industry exec, likely in the United States. Investing is not their main job, has a full-time job and therefore has limited time. 
-Wants	-	What companies are out there? 
+**Wants**	
+-	What companies are out there? 
 -	Where are they located? 
 -	Wants to feel needed 
 -	Wants something that they can help with 
