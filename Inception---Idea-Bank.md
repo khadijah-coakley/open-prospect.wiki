@@ -2,57 +2,49 @@
 
 ***
 
-Registration & Authentication 
+**Registration & Authentication **
+* User can signup/login with email
+* User can signup/login with Linkedin
+* User can signup/login with Angel List
+* User can submit a form to invest in Vested World - http://500.co/invest/
+* User can submit some information that allows us to filter or curate a list of opportunities for them (location, risk tolerance, industry vertical)
+* Invested in an investment platform before?
+* User submits some information that allows us to filter or curate a list of opportunities for them (location, risk tolerance, industry vertical)
+* User can verify they are accredited before signing up on the platform
+* User can verify they are accredited after signing up to see areas of the site that aren’t for accredited investors 
+* User can realtime chat with a Vested World Admin via a javascript plugin - ie. https://www.intercom.io/
+* User can submit form to schedule a demo that responds with a calendar invite 
 
--	User can signup/login with email
--	User can signup/login with Linkedin
--	User can signup/login with Angel List
--	User can submit a form to invest in Vested World - http://500.co/invest/
--	User can submit some information that allows us to filter or curate a list of opportunities for them (location, risk tolerance, industry vertical)
--	Invested in an investment platform before?
--	User submits some information that allows us to filter or curate a list of opportunities for them (location, risk tolerance, industry vertical)
--	User can verify they are accredited before signing up on the platform
--	User can verify they are accredited after signing up to see areas of the site that aren’t for accredited investors 
--	User can realtime chat with a Vested World Admin via a javascript plugin - ie. https://www.intercom.io/
--	User can submit form to schedule a demo that responds with a calendar invite 
+**Accreditation**
+* User can submit information to prove accreditation
+* System limits information to users who aren't accredited on an opportunity
 
-Accreditation
--	User can submit information to prove accreditation
--	System limits information to users who aren't accredited on an opportunity
+**Searching for Opportunities**
+* User can view a list of opportunities
+* User can filter opportunities based on various metrics
+* User can search for opportunities
+* User can view opportunities on a map
+* User can save searches/filters
+* User can create alerts for for searches/filters that send them an email when a new opportunity matches that alert
+* User can request to learn about more opportunities by requesting information from the vested world admins if they don’t find what they are looking for. They also might be able to just do this on their own 
 
-Searching for Opportunities
--	User can view a list of opportunities
--	User can filter opportunities based on various metrics
--	User can search for opportunities
--	User can view opportunities on a map
--	User can save searches/filters
--	User can create alerts for for searches/filters that send them an email when a new opportunity matches that alert
--	User can request to learn about more opportunities by requesting information from the vested world admins if they don’t find what they are looking for. They also might be able to just do this on their own 
+**Individual Opportunities **
+* User can view documents related to an opportunity
+* User can commit to a transaction by indicating the amount they want to invest in an opportunity (questions: is this binding and can they back out?)
+* Special, admin-vetted users can CRUD opportunities and add information about an opportunity
+* System marks an opportunity as closed
+* User can opt-out of displaying that they invested in an opportunity
+* User can view the Vested World contribution
+* User can submit that they are interested in investing with the amount and contact information
+* User can access documents associated with their investment
+* User can upload signed information to the site
 
-
- 
-
-Ideas Catalog (cont.)
-
-Individual Opportunities 
-
--	User can view documents related to an opportunity
--	User can commit to a transaction by indicating the amount they want to invest in an opportunity (questions: is this binding and can they back out?)
--	Special, admin-vetted users can CRUD opportunities and add information about an opportunity
--	System marks an opportunity as closed
--	User can opt-out of displaying that they invested in an opportunity
--	User can view the Vested World contribution
--	User can submit that they are interested in investing with the amount and contact information
--	User can access documents associated with their investment
--	User can upload signed information to the site
-
-Individual Opportunity Q&A
-
--	User can view Q&A about the opportunity (admin is notified when a question is asked)
--	Admin can tag/categorize Q&A about an opportunity
--	Admin can delete Q&A that has been submitted
--	Users can up vote responses so they are more prominently displayed
--	System flags potential spam
+**Individual Opportunity Q&A**
+* User can view Q&A about the opportunity (admin is notified when a question is asked)
+* Admin can tag/categorize Q&A about an opportunity
+* Admin can delete Q&A that has been submitted
+* Users can up vote responses so they are more prominently displayed
+* System flags potential spam
 
 **Opportunity Management **
 * Admins can set the minimum investment amount
