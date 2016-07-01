@@ -1,5 +1,7 @@
 ### Ideas Bank
 
+***
+
 **Transaction Management**
 * Admin can manage transaction documents
 * Users can view documents associated with their transaction 
