@@ -1,4 +1,5 @@
 **Opportunity Highlights**
+
 1. Situation / Pain Points
 2. Solution(s) Offered by [Company Name]
 3. How
