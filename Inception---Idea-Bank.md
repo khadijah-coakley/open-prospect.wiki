@@ -1,6 +1,6 @@
 ### Ideas Bank
 
-**Transaction Management **
+**Transaction Management**
 * Admin can manage transaction documents
 * Users can view documents associated with their transaction 
 * Users can wire money associated with a transaction 
