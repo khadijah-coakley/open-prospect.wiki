@@ -13,3 +13,7 @@
 * Message other investors directly
 * Allow entrepreneurs to seek out investors with specific functional, industry, geographic expertise (potentially limited or moderated by VW admin)
 * View investors LinkedIn, Facebook, Twitter, etc. profiles
+
+**Examples:**
+* https://angel.co/fg-angels
+* https://angel.co/arena-ventures/syndicate
